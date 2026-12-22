@@ -1,0 +1,36 @@
+<section class="timer panel">
+<div class="seg"><button id="work">Focus</button><button id="rest">Break</button></div>
+<div class="dial"><svg viewBox="0 0 300 300" aria-hidden="true">
+<circle cx="150" cy="150" r="141" fill="none" stroke="var(--line)" stroke-width="9"/>
+<circle cx="150" cy="150" r="141" fill="none" stroke="var(--brand)" stroke-width="9" pathLength="100" stroke-linecap="round" id="ring" stroke-dasharray="100 100" transform="rotate(-90 150 150)"/>
+<circle cx="150" cy="150" r="125" fill="none" stroke="var(--muted)" stroke-width="6" pathLength="360" stroke-dasharray="0.8 5.2" opacity=".43"/></svg>
+<div><b id="phase">FOCUS</b><strong id="time" role="timer">25:00</strong><span class="muted" id="status" aria-live="polite"></span></div>
+</div>
+<div class="actions"><button class="secondary" id="restart" title="Reset interval" aria-label="Reset interval"><i data-i="reset"></i></button><button class="primary" id="toggle"></button><button class="secondary" id="skip" title="Next interval" aria-label="Next interval"><i data-i="skip"></i></button></div>
+<p id="next" class="hint"></p>
+<svg class="hills" viewBox="0 0 700 130" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="554" cy="64" r="36" fill="#ffb373"/>
+<path d="M0 10Q93 44 140 68L212 42Q340 129 438 77L510 54L568 80Q610 43 700 30V130H0" fill="#bcb7df"/>
+<path d="M0 46Q103 29 258 93T512 88T700 47V130H0Z" fill="#8787ba"/>
+<path d="M0 68Q118 62 258 110T580 96Q642 80 700 81V130H0" fill="#565886"/>
+<g fill="#343963"><path id="tree" d="M0 1l-5 15h3l-7 14h5l-8 16h10v8h4v-8h10L4 30h5L2 16h3Z" transform="translate(65 31) scale(1.25)"/>
+<path d="M0 82Q98 65 240 130H0M460 130Q620 106 700 57V130"/>
+<path d="M628 38l-8 22h4l-11 23h8l-10 18h34l-10-18h7l-10-23h4ZM656 18l-11 26h6l-15 30h10l-13 24h45l-13-24h10l-14-30h6ZM31 53 17 93h28ZM102 44 84 97h36Z"/></g>
+<path d="M145 21q6-1 10 5 4-7 11-7m14-6q4 0 8 4 2-5 7-5" fill="none" stroke="var(--brand)" stroke-width="2"/></svg>
+</section>
+<aside>
+<div class="bar"><h2>Timer settings</h2><button class="icon" id="reset" title="Restore defaults"><i data-i="reset"></i></button></div>
+<div class="part">
+<div class="duo"><label>Focus (min)<input id="focus" type="number" min="1" max="180" required value="25"></label><label>Break (min)<input id="break" type="number" required min="1" max="60" value="5"></label></div>
+<div class="actions presets"><button data-preset="25,5">25 / 5</button><button data-preset="50,10">50 / 10</button><button data-preset="90,15">90 / 15</button></div>
+<label class="row">Start breaks automatically<input id="auto" type="checkbox" checked></label>
+</div>
+<div class="part">
+<div class="row"><label for="volume">Bell volume</label><output id="level">60%</output></div>
+<div class="row"><input id="volume" type="range" min="0" max="100" value="60"><button id="test">Test</button></div>
+<label class="row">Desktop reminders<input type="checkbox" id="alerts"></label>
+<small id="notice">Keep the app open to hear your bell.</small>
+</div>
+<div class="part"><h3>Today</h3><div class="duo"><div class="example"><small>Focus sessions</small><b id="sessions">0</b></div><div class="example"><small>Minutes focused</small><b id="minutes">0</b></div></div><p class="hint">Only completed focus sessions count.</p></div>
+</aside>
+<dialog id="switch"><h2>End this interval?</h2><p>Time spent in an unfinished interval won’t count toward your daily total.</p><div class="row"><button id="stay">Keep timer</button><button id="end" class="primary">End interval</button></div></dialog>

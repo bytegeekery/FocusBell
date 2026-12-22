@@ -1,0 +1,16 @@
+.timer{background:linear-gradient(175deg,var(--panel) 30%,var(--pale));display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;padding:34px 10px 100px;isolation:isolate}
+.seg{display:flex;gap:4px;border:1px solid var(--line);padding:4px;border-radius:14px;background:var(--bg)}
+.seg button{padding:9px 28px;border-color:transparent;color:var(--muted);background:none}
+.seg button[aria-pressed=true],.presets button[aria-pressed=true]{background:var(--pale);color:var(--brand);border-color:var(--brand)}
+.dial{position:relative;width:min(360px,82%,44vh);min-width:240px;aspect-ratio:1;margin:24px 0}
+.dial svg{width:100%;height:100%}.dial div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}
+.dial strong{font-size:clamp(48px,6.45vw,78px);font-weight:770;letter-spacing:-.065em;font-variant-numeric:tabular-nums;line-height:1.1}
+.dial b{letter-spacing:3px;color:var(--brand);font-size:13px}.timer .actions{gap:12px}
+.secondary{width:46px;height:46px;padding:0;border-radius:50%}
+#toggle{width:150px;border-radius:30px;font-size:17px;min-height:52px}
+#next{margin-top:15px}
+.hills{position:absolute;width:100%;height:106px;bottom:0;z-index:-1}
+.presets button{flex:1;font-size:13px;padding:8px 5px}
+#level{color:var(--brand);font-weight:750}
+#test{min-width:70px}.example b{font-size:23px}
+@media(max-width:800px){.timer{padding:20px 5px 64px}.dial{width:250px;margin:14px 0}.hills{height:60px}.dial strong{font-size:50px}#next{margin-top:9px}#toggle{min-height:44px;width:120px}}

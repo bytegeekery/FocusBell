@@ -1,0 +1,5 @@
+Choose your focus and break lengths or select a preset. Press Start focus. Pause to take a moment, or use the next button to end the interval early. Only completed focus sessions count toward today’s total.
+
+A bell signals the end of each interval. Use Test to check the volume. Automatic breaks start after focus ends. The next focus session starts when you are ready. Enable desktop reminders if your system supports them.
+
+Keep this window open. The timer uses the device clock. Sleep, clock changes and background browser restrictions can affect the bell. Settings and completed totals stay on this device when storage is available. Closing the app stops an unfinished interval.

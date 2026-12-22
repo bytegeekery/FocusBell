@@ -1,0 +1,46 @@
+{
+  "applicationId": "com.bytegeekery.focusbell",
+  "applicationName": "FocusBell",
+  "author": "byteGeekery",
+  "description": "Set a focus timer with adjustable breaks, sound and desktop reminders.",
+  "version": "1.0.0",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "nativeAllowList": [
+    "storage.getData",
+    "storage.setData",
+    "os.open",
+    "os.showNotification"
+  ],
+  "modes": {
+    "window": {
+      "title": "Focus Bell",
+      "width": 1160,
+      "height": 820,
+      "minWidth": 820,
+      "minHeight": 630,
+      "center": true,
+      "icon": "/resources/icon.png",
+      "resizable": true,
+      "exitProcessOnClose": true,
+      "enableInspector": false
+    }
+  },
+  "cli": {
+    "binaryName": "FocusBell",
+    "resourcesPath": "/resources/",
+    "extensionsPath": "/extensions/",
+    "clientLibrary": "/resources/neutralino.js",
+    "binaryVersion": "6.11.0",
+    "clientVersion": "6.11.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "focusbell",
+  "version": "1.0.0",
+  "description": "Set a focus timer with adjustable breaks, sound and desktop reminders.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "byteGeekery",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@neutralinojs/lib": "6.11.0",
+    "@neutralinojs/neu": "11.8.0",
+    "esbuild": "0.28.2"
+  },
+  "app": {
+    "id": "FocusBell",
+    "name": "Focus Bell",
+    "color": "#55509a",
+    "bright": "#c2bafa",
+    "tint": "#edebfc",
+    "description": "Set a focus timer with adjustable breaks, sound and desktop reminders."
+  },
+  "private": true
+}
